@@ -3,15 +3,15 @@
 ### `Function<T,R>`
 
 - T 타입을 입력 받고, R 타입을 리턴
-  - `R apply(T t)`
+  - R apply(T t)
 - 함수 조합용 메소드
-  - `andThen`: 뒤에 있는 함수 > 앞에 있는 함수에
-  - `compose`: 앞에 있는 함수 > 뒤에 있는 함수에
+  - andThen: 뒤에 있는 함수 > 앞에 있는 함수에
+  - compose: 앞에 있는 함수 > 뒤에 있는 함수에
 
 ### `BiFunction<T,U,R>`
 
 - 두 개의 타입 (T, U)를 입력 받고, R 타입을 리턴
-  - `R apply(T t, U u)`
+  - R apply(T t, U u)
 
 ### `Consumer<T>`
 
