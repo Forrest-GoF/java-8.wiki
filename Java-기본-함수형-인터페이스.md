@@ -1,5 +1,3 @@
-# Java 기본 함수형 인터페이스
-
 > java.util.function
 
 ### Function<T,R>
