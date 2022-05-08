@@ -1,5 +1,5 @@
 ## 더 자바, Java 8
-> 백기선
+> by 백기선
 
 ![img](https://cdn.inflearn.com/public/course-325598-cover/493b8680-7652-4ea8-8e57-a53e58b1622f)
 
