@@ -1,6 +1,6 @@
 > java.util.function
 
-### Function<T,R>
+#### `Function<T,R>`
 
 - T 타입을 입력 받고, R 타입을 리턴
   - `R apply(T t)`
