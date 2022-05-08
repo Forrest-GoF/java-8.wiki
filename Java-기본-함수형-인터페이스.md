@@ -16,28 +16,28 @@
 ### `Consumer<T>`
 
 - T 타입을 입력 받고, 리턴 X
-  - `void Accept(T t)`
+  - void Accept(T t)
 - 함수 조합용 메소드
-  - `andThen`
+  - andThen
 
 ### `Supplier<T>`
 
 - 아무 값도 입력 받지 않고, T 타입 리턴
-  - `T get()`
+  - T get()
 
 ### `Predicate<T>`
 
 - T 타입을 입력 받고, boolean 타입 리턴
-  - `boolean test(T t)`
+  - boolean test(T t)
 - 함수 조합용 메소드
-  - `And`
-  - `Or`
-  - `Negate`
+  - And
+  - Or
+  - Negate
 
 ### `UnaryOperator<T>`
 
 - T 타입을 입력 받고, T 타입을 리턴
-  - `T apply(T t)`
+  - T apply(T t)
   - Function<T, R> 의 특수한 형태.
 
 ### `BinaryOperator<T>`
