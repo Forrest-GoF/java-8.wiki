@@ -14,11 +14,11 @@ names.forEach(new Consumer<String>() {
 });
 ```
 #### 2. 람다 적용
-```
+```java
 names.forEach(s -> System.out.println(s));
 ```
 #### 3. 메소드 레퍼런스 사용 (스태틱 메소드 참조 방식)
-```
+```java
 names.forEach(System.out::println);
 ```
 
