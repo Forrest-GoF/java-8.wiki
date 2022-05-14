@@ -1,8 +1,4 @@
 ## 자주 쓰이는 기본 메소드
-```java
-List<String> names = new ArrayList<>();
-```
-
 ### forEach
 ```java
 for (String n : names)
