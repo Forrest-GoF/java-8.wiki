@@ -46,7 +46,6 @@ names.sort(String::compareToIgnoreCase);
 ```
 
 ## Default Methods를 통한 간결화
-- 자바 8 이후에는 인터페이스에서 **기본 메소드**로 선언하여 구현체에서 원하는 부분만 구현이 가능짐.
 ### 자바 8 이전
 인터페이스에서 구현하기 싫은 부분이 있다면 인터페이스를 상속받는 **추상 클래스**를 정의하여 구현체에서 원하는 부분만을 구현함.
 ```java
@@ -70,6 +69,7 @@ class ImplA extends Abstract {
 }
 ```
 ### 자바 8 이후
+자바 8 이후에는 인터페이스에서 **기본 메소드**로 선언하여 구현체에서 원하는 부분만 구현이 가능짐.
 ```java
 interface Interface {
     default void a() {}
