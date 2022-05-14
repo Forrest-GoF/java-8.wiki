@@ -37,6 +37,7 @@ names.removeIf(s -> s.startsWith("k"));
 ```
 
 ### Comparator
+// sort(Comparator<T>)
 ```java
 names.sort(String::compareToIgnoreCase);
 ```
