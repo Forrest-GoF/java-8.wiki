@@ -78,8 +78,9 @@ interface Interface {
 }
 
 class ImplA implements Interface {
+    @Override
     public void a() {
-        System.out.println("A");
+        System.out.println("a");
     }
 }
 ```
