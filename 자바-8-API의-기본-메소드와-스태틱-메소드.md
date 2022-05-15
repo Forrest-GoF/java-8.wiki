@@ -71,6 +71,12 @@ class ImplA extends Abstract {
 ### 자바 8 이후
 인터페이스에서 **기본 메소드**로 선언하면 구현체에서 원하는 부분만 구현이 가능하다.
 ```java
+interface Interface {
+    default void a() {}
+    default void b() {}
+    default void c() {}
+}
+
 class ImplA implements Interface {
     @Override
     public void a() {
