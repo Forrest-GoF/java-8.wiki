@@ -43,15 +43,18 @@ names.sort(String::compareToIgnoreCase);
 ```
 
 ## Default Methods를 통한 간결화
-### 자바 8 이전
-인터페이스에서 구현하기 싫은 부분이 있다면 인터페이스를 상속받는 **추상 클래스**를 정의하여 구현체에서 원하는 부분만을 구현함.
+아래 인터페이스의 구현체에서`void a()`만 구현하고 싶다면 어떻게 해야 할까?
 ```java
 interface Interface {
     void a();
     void b();
     void c();
 }
-
+```
+### 자바 8 이전
+- 인터페이스를 상속받는 **추상 클래스**를 정의하여 모든 메소드를 구현하되, 구현부를 비워둔다.
+- 해당 추상클래스를 상속받는 구현체는 원하는 메소드만 재정의한다.
+```java
 abstract class Abstract implements Interface {
     public void a() {}
     public void b() {}
@@ -66,7 +69,7 @@ class ImplA extends Abstract {
 }
 ```
 ### 자바 8 이후
-자바 8 이후에는 인터페이스에서 **기본 메소드**로 선언하여 구현체에서 원하는 부분만 구현이 가능짐.
+인터페이스에서 **기본 메소드**로 선언하면 구현체에서 원하는 부분만 구현이 가능하다.
 ```java
 interface Interface {
     default void a() {}
