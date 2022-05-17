@@ -23,3 +23,11 @@
 - `allMatch`: 전부 true면 true 리턴
 - `forEach`
 - `min` / `max`
+
+### Collectors
+> Stream을 일반적인 List, Set 등으로 변경시키기 위한 클래스
+- `Stream.collect()`메소드의 파라미터는 Collectors 클래스의 구현체가 들어가야한다.
+- Collectors 클래스의 구현체는 Collectors 클래스의 static 메소드를 통해 얻을 수 있다.
+    - `Collectors.toList()`: 스트림을 `ArrayList`로 변환시키는 Collectors 구현체를 반환함.
+    - `Collectors.toCollection(LinkedList::new)`: 스트림을 `LinkedList`로 변환시키는 Collectors 구현체를 반환함.
+
