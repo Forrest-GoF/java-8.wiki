@@ -86,9 +86,9 @@ thread.start();
 
 System.out.println("Hello: " + Thread.currentThread().getName());
 try {
-    thread.join();
+    thread.join();    // Thread를 기다린다.
 } catch (InterruptedException e) {
-    e.printStackTrace();    // Thread를 기다린다.
+    e.printStackTrace();
 }
 System.out.println(thread + " is finished");
 ```
